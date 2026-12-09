@@ -59,6 +59,6 @@
     "wa-sticker-formatter": "latest"
   },
   "engines": {
-    "node": "22.x"
+    "node": ">=20.19.0"
   }
 }
